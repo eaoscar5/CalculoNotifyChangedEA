@@ -1,0 +1,1 @@
+C:\Users\Shiny\source\repos\CalculoNotifyChanged_OJEA\CalculoNotifyChanged_OJEA.csproj;x64
